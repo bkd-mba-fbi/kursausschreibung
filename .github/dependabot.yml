@@ -1,14 +1,13 @@
 # Dependabot version updates (#216)
 #
-# Every Monday Dependabot opens pull requests against develop:
-#   - one grouped PR with all minor and patch updates
-#   - one PR per major update (may break code, plan it in an issue)
-#   - one grouped PR for the GitHub Actions used in .github/workflows
+# Every Monday 06:00 Dependabot opens pull requests against develop:
+#   - 1 PR with all minor and patch updates of the npm packages
+#   - 1 PR per major update (can break code: create an issue, plan it)
+#   - 1 PR with all updates of the GitHub Actions in .github/workflows
 #
-# Note: Dependabot reads this file from the default branch (master).
-# It is active after develop has been merged into master.
+# Active only when this file is on master (Dependabot reads master only).
 #
-# Process (owner, deadlines): see the pull request of #216 / project wiki.
+# Who does what, deadlines: wiki/dependabot-prozess.md
 
 version: 2
 updates:
