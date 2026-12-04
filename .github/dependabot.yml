@@ -1,0 +1,48 @@
+# Dependabot version updates (#216)
+#
+# Every Monday 06:00 Dependabot opens pull requests against develop:
+#   - 1 PR with all minor and patch updates of the npm packages
+#   - 1 PR per major update (can break code: create an issue, plan it)
+#   - 1 PR with all updates of the GitHub Actions in .github/workflows
+#
+# Active only when this file is on master (Dependabot reads master only).
+#
+# Who does what, deadlines: wiki/dependabot-prozess.md
+
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    target-branch: "develop"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Zurich"
+    open-pull-requests-limit: 10
+    assignees:
+      - "WalidBoul"
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    target-branch: "develop"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Zurich"
+    assignees:
+      - "WalidBoul"
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
